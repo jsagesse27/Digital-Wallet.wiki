@@ -1,4 +1,4 @@
-# Welcome to the Digital-Wallet wiki!
+# Welcome to the Digital Wallet wiki!
 
 ##  **Who is it for?**
 People with a bitcoin account (and bank account for the future).
