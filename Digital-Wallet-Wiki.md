@@ -28,3 +28,9 @@ Any & everywhere that you have wifi or cell signal
 - Transfers
 - Power
 - Touchscreen display
+
+#Materials
+
+lcd screen
+pi
+2 push buttons
