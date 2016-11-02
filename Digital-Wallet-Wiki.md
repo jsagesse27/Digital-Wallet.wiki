@@ -1,5 +1,8 @@
 # Welcome to the Digital Wallet wiki!
 
+## Concept
+Make a physical bitcoin wallet that stores bitcoin and private keys. You'll be able to check your bitcoin and sign trans
+
 ##  **Who is it for?**
 People with a bitcoin account (and bank account for the future).
 
